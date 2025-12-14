@@ -1,0 +1,8 @@
+# Ignore dataset
+Reviews.csv
+
+# Ignore trained models
+*.pkl
+
+# Ignore cache
+__pycache__/
