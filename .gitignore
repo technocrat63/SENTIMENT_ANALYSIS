@@ -1,8 +1,6 @@
-# Ignore dataset
-Reviews.csv
-
-# Ignore trained models
+notepad .gitignore
+data.csv
+*.zip
+*.h5
 *.pkl
 
-# Ignore cache
-__pycache__/
